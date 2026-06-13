@@ -20,6 +20,8 @@ from .contextualai_rerank_tool.contextual_rerank_tool import ContextualAIRerankT
 from .couchbase_tool.couchbase_tool import CouchbaseFTSVectorSearchTool
 from .crewai_enterprise_tools.crewai_enterprise_tools import CrewaiEnterpriseTools
 from .crewai_platform_tools.crewai_platform_tools import CrewaiPlatformTools
+from .crw_scrape_website_tool.crw_scrape_website_tool import CrwScrapeWebsiteTool
+from .crw_search_tool.crw_search_tool import CrwSearchTool
 from .csv_search_tool.csv_search_tool import CSVSearchTool
 from .dalle_tool.dalle_tool import DallETool
 from .databricks_query_tool.databricks_query_tool import DatabricksQueryTool

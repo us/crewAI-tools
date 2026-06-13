@@ -43,6 +43,9 @@ multion = [
 firecrawl-py = [
     "firecrawl-py>=1.8.0",
 ]
+crw = [
+    "crw>=0.1.0",
+]
 composio-core = [
     "composio-core>=0.6.11.post1",
 ]

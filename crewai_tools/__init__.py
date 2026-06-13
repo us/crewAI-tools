@@ -26,6 +26,8 @@ from .tools import (
     CouchbaseFTSVectorSearchTool,
     CrewaiEnterpriseTools,
     CrewaiPlatformTools,
+    CrwScrapeWebsiteTool,
+    CrwSearchTool,
     CSVSearchTool,
     DallETool,
     DatabricksQueryTool,
